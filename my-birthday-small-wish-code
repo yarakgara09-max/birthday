@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #080808;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.card {
+    width: 340px;
+    height: 520px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #fff5f2, #f9cfd5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 35px #ff8da8;
+}
+
+.name {
+    margin-top: 25px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #e6004c;
+    letter-spacing: 5px;
+    opacity: 0;
+    animation: nameReveal 2s ease 4s forwards,
+               nameGlow 1.5s infinite alternate 6s;
+}
+
+@keyframes nameReveal {
+    0% {
+        opacity: 0;
+        transform: scale(0) rotate(-15deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes nameGlow {
+    from {
+        text-shadow: 0 0 5px pink;
+    }
+
+    to {
+        text-shadow: 0 0 20px red,
+                     0 0 35px pink;
+    }
+}
+
+h1 {
+    color: #d6336c;
+    font-size: 27px;
+    margin-top: 35px;
+    opacity: 0;
+    animation: showText 2s ease 2s forwards;
+}
+
+p {
+    color: #9d3154;
+    margin-top: 12px;
+    opacity: 0;
+    animation: showText 2s ease 3s forwards;
+}
+
+.heart {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    animation: heartbeat 1s infinite;
+    filter: drop-shadow(0 0 15px #ff1744);
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 80px;
+    background: linear-gradient(135deg, #ff8fa9, #e6004c);
+    border-radius: 50px 50px 0 0;
+}
+
+.heart::before {
+    left: 50px;
+    transform: rotate(-45deg);
+    transform-origin: 0 100%;
+}
+
+.heart::after {
+    left: 0;
+    transform: rotate(45deg);
+    transform-origin: 100% 100%;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.2); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.15); }
+}
+
+@keyframes showText {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.particle {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background: #ff4f81;
+    border-radius: 50%;
+    animation: float 4s infinite ease-in-out;
+    box-shadow: 0 0 10px #ff4f81;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100px) scale(0);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-200px) scale(1.5);
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>Happy Birthday!</h1>
+
+<p>I wish you many more happy returns of the day</p>
+
+<div class="name"> SRINU ❤️</div>
+
+    <span class="particle" style="left:20%; top:60%;"></span>
+    <span class="particle" style="left:80%; top:70%; animation-delay:1s;"></span>
+    <span class="particle" style="left:35%; top:30%; animation-delay:2s;"></span>
+    <span class="particle" style="left:65%; top:40%; animation-delay:1.5s;"></span>
+    <span class="particle" style="left:50%; top:80%; animation-delay:0.5s;"></span>
+    <span class="particle" style="left:15%; top:45%; animation-delay:2.5s;"></span>
+
+</div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #080808;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.card {
+    width: 340px;
+    height: 520px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #fff5f2, #f9cfd5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 35px #ff8da8;
+}
+
+.name {
+    margin-top: 25px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #e6004c;
+    letter-spacing: 5px;
+    opacity: 0;
+    animation: nameReveal 2s ease 4s forwards,
+               nameGlow 1.5s infinite alternate 6s;
+}
+
+@keyframes nameReveal {
+    0% {
+        opacity: 0;
+        transform: scale(0) rotate(-15deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes nameGlow {
+    from {
+        text-shadow: 0 0 5px pink;
+    }
+
+    to {
+        text-shadow: 0 0 20px red,
+                     0 0 35px pink;
+    }
+}
+
+h1 {
+    color: #d6336c;
+    font-size: 27px;
+    margin-top: 35px;
+    opacity: 0;
+    animation: showText 2s ease 2s forwards;
+}
+
+p {
+    color: #9d3154;
+    margin-top: 12px;
+    opacity: 0;
+    animation: showText 2s ease 3s forwards;
+}
+
+.heart {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    animation: heartbeat 1s infinite;
+    filter: drop-shadow(0 0 15px #ff1744);
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 80px;
+    background: linear-gradient(135deg, #ff8fa9, #e6004c);
+    border-radius: 50px 50px 0 0;
+}
+
+.heart::before {
+    left: 50px;
+    transform: rotate(-45deg);
+    transform-origin: 0 100%;
+}
+
+.heart::after {
+    left: 0;
+    transform: rotate(45deg);
+    transform-origin: 100% 100%;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.2); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.15); }
+}
+
+@keyframes showText {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.particle {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background: #ff4f81;
+    border-radius: 50%;
+    animation: float 4s infinite ease-in-out;
+    box-shadow: 0 0 10px #ff4f81;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100px) scale(0);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-200px) scale(1.5);
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>Happy Birthday!</h1>
+
+<p>I wish you many more happy returns of the day</p>
+
+<div class="name"> SRINU ❤️</div>
+
+    <span class="particle" style="left:20%; top:60%;"></span>
+    <span class="particle" style="left:80%; top:70%; animation-delay:1s;"></span>
+    <span class="particle" style="left:35%; top:30%; animation-delay:2s;"></span>
+    <span class="particle" style="left:65%; top:40%; animation-delay:1.5s;"></span>
+    <span class="particle" style="left:50%; top:80%; animation-delay:0.5s;"></span>
+    <span class="particle" style="left:15%; top:45%; animation-delay:2.5s;"></span>
+
+</div>
+
+</body>
+</html>
+
